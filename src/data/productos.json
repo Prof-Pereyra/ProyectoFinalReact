@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "Auriculares Bluetooth Pro",
+    "precio": 29999,
+    "categoria": "electronica",
+    "descripcion": "Auriculares inalámbricos con cancelación de ruido activa, 30hs de batería y sonido envolvente 360°.",
+    "imagen": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80",
+    "stock": 15,
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "nombre": "Smartwatch Series X",
+    "precio": 49999,
+    "categoria": "electronica",
+    "descripcion": "Reloj inteligente con monitor cardíaco, GPS integrado y resistencia al agua hasta 50m.",
+    "imagen": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80",
+    "stock": 8,
+    "rating": 4.6
+  },
+  {
+    "id": 3,
+    "nombre": "Mochila Urban Pro",
+    "precio": 18500,
+    "categoria": "accesorios",
+    "descripcion": "Mochila ergonómica con puerto USB integrado, compartimento para laptop 15\" y material impermeable.",
+    "imagen": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80",
+    "stock": 20,
+    "rating": 4.5
+  },
+  {
+    "id": 4,
+    "nombre": "Teclado Mecánico RGB",
+    "precio": 35000,
+    "categoria": "electronica",
+    "descripcion": "Teclado mecánico con switches blue, retroiluminación RGB personalizable y estructura de aluminio.",
+    "imagen": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&q=80",
+    "stock": 12,
+    "rating": 4.7
+  },
+  {
+    "id": 5,
+    "nombre": "Lámpara LED Inteligente",
+    "precio": 9800,
+    "categoria": "hogar",
+    "descripcion": "Lámpara con control por voz, 16 millones de colores y compatible con Alexa y Google Home.",
+    "imagen": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&q=80",
+    "stock": 30,
+    "rating": 4.3
+  },
+  {
+    "id": 6,
+    "nombre": "Mouse Inalámbrico Ergo",
+    "precio": 14200,
+    "categoria": "electronica",
+    "descripcion": "Mouse ergonómico vertical con 6 botones programables, conexión dual y batería de larga duración.",
+    "imagen": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&q=80",
+    "stock": 25,
+    "rating": 4.4
+  }
+]

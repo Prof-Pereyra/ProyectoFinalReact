@@ -1,0 +1,77 @@
+.item-list {
+  padding: 2rem 0;
+}
+
+.item-list__loading,
+.item-list__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 5rem 0;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.item-list__empty span {
+  font-size: 3rem;
+}
+
+.item-list__spinner {
+  width: 44px;
+  height: 44px;
+  border: 3px solid rgba(167, 139, 250, 0.2);
+  border-top-color: #a78bfa;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Barra de búsqueda ── */
+.item-list__search {
+  max-width: 480px;
+  margin: 0 auto 2rem;
+}
+
+.item-list__search .input-group-text {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #a78bfa;
+}
+
+.item-list__search .form-control {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #f0f0f5;
+}
+
+.item-list__search .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.item-list__search .form-control:focus {
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 0.2rem rgba(167, 139, 250, 0.25);
+  border-color: #a78bfa;
+  color: #f0f0f5;
+}
+
+/* ── Paginador (tema oscuro) ── */
+.item-list .pagination {
+  --bs-pagination-bg: rgba(255, 255, 255, 0.04);
+  --bs-pagination-border-color: rgba(255, 255, 255, 0.12);
+  --bs-pagination-color: #f0f0f5;
+  --bs-pagination-hover-bg: rgba(167, 139, 250, 0.2);
+  --bs-pagination-hover-color: #fff;
+  --bs-pagination-hover-border-color: rgba(167, 139, 250, 0.4);
+  --bs-pagination-focus-bg: rgba(167, 139, 250, 0.2);
+  --bs-pagination-focus-color: #fff;
+  --bs-pagination-active-bg: #a78bfa;
+  --bs-pagination-active-border-color: #a78bfa;
+  --bs-pagination-disabled-bg: rgba(255, 255, 255, 0.02);
+  --bs-pagination-disabled-color: rgba(255, 255, 255, 0.3);
+  --bs-pagination-disabled-border-color: rgba(255, 255, 255, 0.08);
+}

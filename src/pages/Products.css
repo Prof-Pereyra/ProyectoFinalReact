@@ -1,0 +1,51 @@
+.products-page {
+  padding: 3rem 0 5rem;
+}
+
+.products-page__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.products-page__header {
+  margin-bottom: 2rem;
+}
+
+.products-page__title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #f0f0f5;
+}
+
+.products-page__subtitle {
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.products-page__filters {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.products-page__filter-btn {
+  text-decoration: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.04);
+  transition: all 0.2s ease;
+}
+
+.products-page__filter-btn:hover,
+.products-page__filter-btn.active {
+  background: rgba(167, 139, 250, 0.15);
+  border-color: rgba(167, 139, 250, 0.4);
+  color: #a78bfa;
+}
