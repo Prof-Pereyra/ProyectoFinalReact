@@ -1,4 +1,10 @@
-.item-card {
+import styled from 'styled-components'
+import { Link } from 'react-router-dom'
+
+// Tarjeta de producto construida con styled-components:
+// componentes estilizados, modulares y con los estilos junto al componente.
+
+export const Card = styled.article`
   width: 100%;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid rgba(255, 255, 255, 0.07);
@@ -7,32 +13,32 @@
   display: flex;
   flex-direction: column;
   transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-}
 
-.item-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(167, 139, 250, 0.3);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
-}
+  &:hover {
+    transform: translateY(-6px);
+    border-color: rgba(167, 139, 250, 0.3);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+  }
+`
 
-.item-card__img-wrapper {
+export const ImgWrapper = styled.div`
   position: relative;
   overflow: hidden;
   height: 200px;
-}
+`
 
-.item-card__img {
+export const Img = styled.img`
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.4s ease;
-}
 
-.item-card:hover .item-card__img {
-  transform: scale(1.05);
-}
+  ${Card}:hover & {
+    transform: scale(1.05);
+  }
+`
 
-.item-card__category {
+export const Category = styled.span`
   position: absolute;
   top: 12px;
   left: 12px;
@@ -46,70 +52,67 @@
   padding: 4px 10px;
   border-radius: 20px;
   border: 1px solid rgba(167, 139, 250, 0.3);
-}
+`
 
-.item-card__body {
+export const Body = styled.div`
   padding: 1.2rem;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
   flex: 1;
-}
+`
 
-.item-card__name {
+export const Name = styled.h3`
   font-size: 1rem;
   font-weight: 600;
   color: #f0f0f5;
   line-height: 1.3;
-}
+`
 
-.item-card__meta {
+export const Meta = styled.div`
   display: flex;
   justify-content: space-between;
   align-items: center;
-}
+`
 
-.item-card__rating {
+export const Rating = styled.span`
   display: inline-flex;
   align-items: center;
   color: #f59e0b;
   font-size: 0.8rem;
-}
 
-.item-card__rating small {
-  color: rgba(255, 255, 255, 0.4);
-  margin-left: 4px;
-}
+  small {
+    color: rgba(255, 255, 255, 0.4);
+    margin-left: 4px;
+  }
+`
 
-.item-card__stock {
+// $low es una prop transitoria: styled-components no la pasa al DOM
+export const Stock = styled.span`
   font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.35);
-}
+  color: ${({ $low }) => ($low ? '#f87171' : 'rgba(255, 255, 255, 0.35)')};
+  font-weight: ${({ $low }) => ($low ? 600 : 400)};
+`
 
-.item-card__stock.low {
-  color: #f87171;
-  font-weight: 600;
-}
-
-.item-card__footer {
+export const Footer = styled.div`
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-top: auto;
   padding-top: 0.5rem;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
-}
+`
 
-.item-card__price {
+export const Price = styled.span`
   font-size: 1.15rem;
   font-weight: 700;
   background: linear-gradient(135deg, #a78bfa, #60a5fa);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-}
+`
 
-.item-card__btn {
+export const DetailButton = styled(Link)`
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -121,9 +124,10 @@
   padding: 0.45rem 1rem;
   border-radius: 8px;
   transition: opacity 0.2s ease, transform 0.2s ease;
-}
 
-.item-card__btn:hover {
-  opacity: 0.85;
-  transform: translateY(-1px);
-}
+  &:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+    color: #fff;
+  }
+`

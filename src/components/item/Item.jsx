@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom'
 import { FaStar, FaArrowRight } from 'react-icons/fa'
-import './Item.css'
+import * as S from './Item.styles'
 
 const Item = ({ id, nombre, precio, imagen, categoria, rating, stock }) => {
   const precioFormateado = precio.toLocaleString('es-AR', {
@@ -9,33 +8,35 @@ const Item = ({ id, nombre, precio, imagen, categoria, rating, stock }) => {
     minimumFractionDigits: 0,
   })
 
+  const stockBajo = stock < 5
+
   return (
-    <article className="item-card">
-      <div className="item-card__img-wrapper">
-        <img src={imagen} alt={nombre} className="item-card__img" />
-        <span className="item-card__category">{categoria}</span>
-      </div>
+    <S.Card>
+      <S.ImgWrapper>
+        <S.Img src={imagen} alt={nombre} />
+        <S.Category>{categoria}</S.Category>
+      </S.ImgWrapper>
 
-      <div className="item-card__body">
-        <h3 className="item-card__name">{nombre}</h3>
+      <S.Body>
+        <S.Name>{nombre}</S.Name>
 
-        <div className="item-card__meta">
-          <span className="item-card__rating" title={`${rating} estrellas`}>
+        <S.Meta>
+          <S.Rating title={`${rating} estrellas`}>
             <FaStar /> <small>{rating}</small>
-          </span>
-          <span className={`item-card__stock ${stock < 5 ? 'low' : ''}`}>
-            {stock < 5 ? `¡Solo ${stock}!` : `Stock: ${stock}`}
-          </span>
-        </div>
+          </S.Rating>
+          <S.Stock $low={stockBajo}>
+            {stockBajo ? `¡Solo ${stock}!` : `Stock: ${stock}`}
+          </S.Stock>
+        </S.Meta>
 
-        <div className="item-card__footer">
-          <span className="item-card__price">{precioFormateado}</span>
-          <Link to={`/producto/${id}`} className="item-card__btn">
+        <S.Footer>
+          <S.Price>{precioFormateado}</S.Price>
+          <S.DetailButton to={`/producto/${id}`}>
             Ver detalle <FaArrowRight />
-          </Link>
-        </div>
-      </div>
-    </article>
+          </S.DetailButton>
+        </S.Footer>
+      </S.Body>
+    </S.Card>
   )
 }
 
